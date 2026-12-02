@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-30T20:38:34.568848+00:00",
-  "log_loss": 0.6228,
+  "updated": "2026-12-02T05:12:15.468451+00:00",
+  "log_loss": 0.6229,
   "brier_score": 0.217,
-  "auc": 0.7055,
+  "auc": 0.7054,
   "calibration_buckets": [
     {
       "bucket": "0-10%",
@@ -19,26 +19,26 @@
     {
       "bucket": "20-30%",
       "predicted": 0.257,
-      "actual": 0.288,
-      "count": 177
+      "actual": 0.284,
+      "count": 176
     },
     {
       "bucket": "30-40%",
       "predicted": 0.356,
-      "actual": 0.325,
+      "actual": 0.328,
       "count": 311
     },
     {
       "bucket": "40-50%",
       "predicted": 0.452,
-      "actual": 0.415,
-      "count": 446
+      "actual": 0.414,
+      "count": 447
     },
     {
       "bucket": "50-60%",
       "predicted": 0.551,
-      "actual": 0.546,
-      "count": 531
+      "actual": 0.545,
+      "count": 532
     },
     {
       "bucket": "60-70%",
@@ -98,54 +98,54 @@
     },
     {
       "year": 2026,
-      "accuracy": 0.6497
+      "accuracy": 0.6461
     }
   ],
-  "accuracy": 0.6541,
+  "accuracy": 0.6539,
   "evaluation": "walk-forward backtest of the shipped QB-adjusted Elo with the offseason roster-value layer, 2017-2026, pre-game information only",
-  "n_scored_games": 2663,
+  "n_scored_games": 2664,
   "vegas_benchmark": {
-    "accuracy": 0.6638,
-    "log_loss": 0.6086,
-    "brier_score": 0.2106,
-    "auc": 0.7248,
-    "n_games": 2439
+    "accuracy": 0.6635,
+    "log_loss": 0.6087,
+    "brier_score": 0.2107,
+    "auc": 0.7246,
+    "n_games": 2440
   },
   "market_edge_backtest": {
     "method": "Hypothetical one-unit moneyline bets when model probability differs from devigged archived market probability. Fixed cutoffs; no threshold chosen after results.",
     "market_price_note": "nflverse archived moneyline fields; capture timestamp and sportsbook are not available in this dataset.",
-    "n_market_games": 2439,
+    "n_market_games": 2440,
     "cutoffs": [
       {
-        "bets": 2439,
-        "win_rate": 0.4555,
-        "roi": -0.0217,
-        "net_units": -52.9,
-        "average_edge": 0.0674,
+        "bets": 2440,
+        "win_rate": 0.4557,
+        "roi": -0.021,
+        "net_units": -51.31,
+        "average_edge": 0.0673,
         "min_edge": 0.0
       },
       {
-        "bets": 1825,
-        "win_rate": 0.4395,
-        "roi": -0.0275,
-        "net_units": -50.22,
-        "average_edge": 0.0859,
+        "bets": 1827,
+        "win_rate": 0.4401,
+        "roi": -0.0258,
+        "net_units": -47.18,
+        "average_edge": 0.0858,
         "min_edge": 0.025
       },
       {
-        "bets": 1289,
-        "win_rate": 0.4298,
-        "roi": -0.0248,
-        "net_units": -32.03,
-        "average_edge": 0.1061,
+        "bets": 1292,
+        "win_rate": 0.4296,
+        "roi": -0.0251,
+        "net_units": -32.44,
+        "average_edge": 0.1059,
         "min_edge": 0.05
       },
       {
-        "bets": 864,
-        "win_rate": 0.4398,
-        "roi": 0.0355,
-        "net_units": 30.65,
-        "average_edge": 0.1279,
+        "bets": 865,
+        "win_rate": 0.4393,
+        "roi": 0.0343,
+        "net_units": 29.65,
+        "average_edge": 0.1278,
         "min_edge": 0.075
       },
       {
@@ -166,8 +166,8 @@
       },
       {
         "season": 2018,
-        "bets": 134,
-        "roi": 0.0683
+        "bets": 135,
+        "roi": 0.0604
       },
       {
         "season": 2019,
@@ -196,8 +196,8 @@
       },
       {
         "season": 2024,
-        "bets": 138,
-        "roi": 0.0822
+        "bets": 139,
+        "roi": 0.0744
       },
       {
         "season": 2025,
@@ -206,11 +206,11 @@
       },
       {
         "season": 2026,
-        "bets": 96,
-        "roi": 0.0603
+        "bets": 97,
+        "roi": 0.0761
       }
     ]
   },
-  "n_training_games": 7454,
+  "n_training_games": 7455,
   "xgboost_available": true
 }
